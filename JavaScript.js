@@ -8,4 +8,11 @@ function getComputerChoice() {
         return "Scissors"
     }
 }
-console.log(getComputerChoice());
+
+function getHumanChoice() {
+    //promt the user to input rock, paper or scissors
+    //return that input
+    let userInput = prompt("Enter your choice (Rock - Paper - Scissors").toLowerCase();
+    return userInput;
+}
+console.log(getHumanChoice())
