@@ -1,0 +1,1 @@
+In this project I will attempt to create the "Rock Paper Scissors" game, using javascript. By the end of this project, I hope to be able to demonstrate better problem solving skills and a better understanding of the syntax of javascript.
