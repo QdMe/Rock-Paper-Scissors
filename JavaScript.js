@@ -51,4 +51,20 @@ function playGame() {
         const computerChoice = getComputerChoice().toLowerCase();
         playRound(humanChoice, computerChoice);
     }
+    console.log(`Your score: ${humanScore}`)
+    console.log(`Computer's score: ${computerScore}`)
+    getWinner()
 }
+
+function getWinner() {
+    console.log("The winner is: ")
+    if (humanScore > computerScore) {
+        console.log("You")
+    } else if (humanScore < computerScore) {
+        console.log("The Computer")
+    } else {
+        console.log("It's a tie")
+    }
+}
+
+playGame();
